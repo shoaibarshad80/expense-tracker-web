@@ -1,4 +1,6 @@
 # SpendSmart 💰✨
+
+![Language](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=white) ![Platform](https://img.shields.io/badge/platform-Web-24292F?logo=project&logoColor=white) [![Live Demo](https://img.shields.io/badge/Live_Demo-visit-2EA44F?logo=vercel&logoColor=white)](https://expense-tracker-web-liard.vercel.app) ![Stars](https://img.shields.io/github/stars/shoaibarshad80/expense-tracker-web?style=social) ![Last%20Commit](https://img.shields.io/github/last-commit/shoaibarshad80/expense-tracker-web/main?label=last%20commit)
 ### *Smart Financial Clarity for the Next Generation*
 
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
@@ -100,3 +102,9 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
 **Built with ❤️ for Students by [SpendSmart Team]**
+
+---
+
+⭐ **Found this project useful? Give it a star — it really helps!**
+
+Connect: [GitHub](https://github.com/shoaibarshad80) · [Portfolio](https://shoaibarshad-seven.vercel.app) · [LinkedIn](https://linkedin.com/in/shoaib-arshad-24200339b)
